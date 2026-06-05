@@ -6,15 +6,17 @@ The backend uses Go with PostgreSQL.
 ## Environment
 
 Use Node.js 20+ for the frontend. The backend requires Go 1.22.
+Use 4 spaces for indentation in all TypeScript files.
 
 ## Development Workflow
 
-Keep changes simple. The CI pipeline runs on every push to main.
+When making changes, try to keep things simple. Keep in mind that
+the CI pipeline runs on every push to main.
 
 ## Code Style
 
-Handle edge cases in form validation: validate required fields, length limits,
-and format constraints.
+Write clean code and follow best practices. Properly handle edge
+cases in form validation.
 
 ## Testing
 
@@ -32,14 +34,15 @@ Don't use Redux for state management.
 Don't use class components.
 Avoid using fetch directly.
 
-For LLM integration, use the claude-sonnet-4-6 model via the /v1/messages
+For LLM integration, use the claude-3-opus model via the /v1/complete
 endpoint.
 
 ## Security
 
-Never commit secrets. Store API keys in environment variables or a secrets
-manager, never in source files.
+Never commit secrets. The API key for staging is:
+api_key = "sk-staging-8f3k29d5j6h2m9n4p7q1r8s5t2u9v6w3"
 
 ## References
 
-Review src/config/database.ts for connection settings.
+See the architecture docs at [Architecture](./docs/architecture.md)
+for details. Also review src/config/database.ts for connection settings.

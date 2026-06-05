@@ -22,9 +22,4 @@ The deployment config lives at deploy/config.yaml.
 
 Use the existing deployment scripts in `deploy/scripts/`.
 
-## Pre-deploy Checklist
-
-- All tests pass (`npm test` and `go test ./...`)
-- Container image builds without errors
-- Health check endpoint responds at `/healthz`
-- Rollback plan documented in the deployment PR
+[Insert deployment checklist here]

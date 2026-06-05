@@ -1,5 +1,5 @@
 ---
-name: code-reviewer
+name: Code_Reviewer
 description: Reviews code for quality and correctness
 ---
 

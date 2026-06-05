@@ -1,5 +1,6 @@
 ---
-paths: ["src/api/**/*.ts"]
+globs: ["src/api/**/*.ts"]
+description: API route conventions
 ---
 
 All API routes must follow RESTful conventions. Use plural nouns for
