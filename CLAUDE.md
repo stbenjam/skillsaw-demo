@@ -9,7 +9,8 @@ Use Node.js 20+ for the frontend. The backend requires Go 1.22.
 
 ## Development Workflow
 
-Keep changes simple. The CI pipeline runs on every push to main.
+You might want to try to keep things simple. Consider that the CI
+pipeline maybe runs on every push to main, so keep that in mind.
 
 ## Code Style
 
